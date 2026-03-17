@@ -1,0 +1,104 @@
+body {
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.addblog-page {
+  display: flex;
+  width: 100vw;
+  height: calc(100vh - 70px);
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 100%;
+  background: #7fa5b2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.left-image {
+  flex: 1;
+  background: url("/src/assets/7.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+.right-image {
+  flex: 1;
+  background: url("/src/assets/7.jpg");
+  background-size: cover;
+  background-position: center;
+
+}
+
+/* Form Container */
+
+.form-container {
+  width: 100px;
+  min-width: 420px;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blog-form {
+  width: 90%;
+}
+
+.blog-form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: palevioletred;
+}
+
+.blog-form label {
+  font-weight: 600;
+  display: block;
+  margin-top: 20px;
+}
+
+.blog-form input,
+.blog-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.blog-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.blog-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: palevioletred;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.blog-form button:hover {
+  background: #1557b0;
+}

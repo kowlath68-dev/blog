@@ -1,0 +1,116 @@
+html,
+body,
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.about-page {
+  height: 50vh;
+  width: 100vw;
+  padding: 50px;
+  text-align: center;
+
+  background: url("/src/assets/nature.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: black;
+}
+
+.about-page h1 {
+  margin-bottom: 20px;
+  font-size: 40px;
+  color: blueviolet;
+}
+
+.about-page p {
+  max-width: 700px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.logo {
+  align-items: center;
+}
+
+
+.who-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 40px;
+  background: #f5f5f5;
+  flex-wrap: wrap;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.who-image {
+  width: 400px;
+  max-width: 100%;
+  height: 300px;
+  background: url("/src/assets/7.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+
+.who-text {
+  max-width: 500px;
+}
+
+.who-text h2 {
+  margin-bottom: 15px;
+  color: palevioletred;
+}
+
+.who-text p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #444;
+}
+
+
+.contact-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #7fa5b2;
+  color: white;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.contact-section h2 {
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-box {
+  background: white;
+  color: #333;
+  padding: 20px 30px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.contact-box h3 {
+  margin-bottom: 10px;
+  color: palevioletred;
+}
